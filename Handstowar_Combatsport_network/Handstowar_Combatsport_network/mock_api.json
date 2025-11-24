@@ -1,0 +1,30 @@
+{
+  "fighters": [
+    {
+      "id": 1,
+      "name": "Sample Fighter",
+      "weight": "155"
+    }
+  ],
+  "managers": [
+    {
+      "id": 1,
+      "name": "John Manager",
+      "email": "john@example.com"
+    }
+  ],
+  "promotions": [
+    {
+      "id": 1,
+      "name": "Midwest Combat",
+      "years": 5
+    }
+  ],
+  "events": [
+    {
+      "id": 1,
+      "state": "NE",
+      "date": "2025-02-10"
+    }
+  ]
+}
